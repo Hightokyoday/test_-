@@ -120,6 +120,16 @@ git push -u origin main
 GitHub → Settings → SSH and GPG keys → New SSH key. Проверка `ssh -T git@github.com`
 подтвердила аутентификацию: `Hi Hightokyoday! You've successfully authenticated`.
 
+## 9. Скриншоты результата
+
+Публичный репозиторий с оформленным README:
+
+![Публичный репозиторий README](images/github_repo_public.jpg)
+
+История коммитов ветки `main`:
+
+![История коммитов main](images/github_commits.jpg)
+
 ## Статус выполнения
 
 | Шаг | Статус |
