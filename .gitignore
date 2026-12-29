@@ -1,0 +1,34 @@
+# --- Windows / OS ---
+Thumbs.db
+Desktop.ini
+*.lnk
+.DS_Store
+
+# --- IDE / editors ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# --- Data: исходные данные НЕ хранятся в git ---
+*.csv
+*.xlsx
+*.parquet
+*.zip
+data/*
+!data/sample.csv
+!data/schema.md
+
+# --- Logs and temporary files ---
+*.log
+temp/
+tmp/
